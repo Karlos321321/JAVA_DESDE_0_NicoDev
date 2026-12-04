@@ -10,9 +10,12 @@ public class IndiceMasaCorporal {
 		
 		double IMC = peso_Kg / (altuta * altuta);
 		
-		System.out.println("Peso: " + peso_Kg + "kg\nAltura: " + altuta + "m\nIMC: " + IMC);
+		System.out.println("Peso: " + peso_Kg + "kg\nAltura: " + altuta + "m");
+		
+		System.out.printf("IMC: %.2f%n" , IMC);
+		
+		System.out.println("carlos");
 		
 
 	}
-
 }
