@@ -5,8 +5,8 @@ public class IndiceMasaCorporal {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
-		double peso_Kg = 68.5;
-		double altuta = 1.70;
+		double peso_Kg = 78.5;
+		double altuta = 1.68;
 		
 		double IMC = peso_Kg / (altuta * altuta);
 		

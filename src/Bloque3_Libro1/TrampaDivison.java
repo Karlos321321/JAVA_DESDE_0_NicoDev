@@ -16,6 +16,7 @@ public class TrampaDivison {
 		System.out.println(resultado2);
 		System.out.println(resultado3);
 
+		
+		
 	}
-
 }
