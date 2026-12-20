@@ -12,6 +12,8 @@ public class DosDecimalesExactos {
 		 double precio = sc.nextDouble();
 		 
 		 System.out.printf("Precio Formateado: %.2f euros%n" , precio);
+		 System.out.printf("Precio Formateado: %.4f euros%n" , precio);
+		 System.out.printf("Precio Formateado: %.0f euros%n" , precio);
 		 
 		 sc.close();
 
