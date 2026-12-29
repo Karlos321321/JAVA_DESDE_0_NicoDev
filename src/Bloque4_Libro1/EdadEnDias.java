@@ -1,3 +1,5 @@
+package Bloque4_Libro1;
+
 import java.util.Scanner;
 
 public class EdadEnDias {
@@ -15,6 +17,7 @@ public class EdadEnDias {
 
     System.out.printf("\nHas vivido aproximadamente: \n%d dias%n%d horas%n%d minutos%n%d segundos%n",edadDias,edadHoras,edadMinutos,edadSegundos);
     
+    sc.close();
     
   }
 }
