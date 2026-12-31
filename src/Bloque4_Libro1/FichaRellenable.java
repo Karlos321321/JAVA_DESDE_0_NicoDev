@@ -19,7 +19,7 @@ public class FichaRellenable {
     System.out.println("Cual es tu peso? ");
     double peso = sc.nextDouble();
     
-    double imc = 
+    double imc = peso/(altura*altura);
     
     sc.nextLine();
     
@@ -33,6 +33,7 @@ public class FichaRellenable {
     System.out.printf("Nombre: %s%n", nombre);
     System.out.printf("Edad: %4d años%n", edad);
     System.out.printf("Altura: %.2f m%n" , altura);
+    System.out.printf("IMC: %8.2f%n" , imc);
     System.out.printf("Ciudad: %s%n" , ciudad);
     System.out.printf("Carnet: %s%n" , carnet);
     System.out.println("===============");
