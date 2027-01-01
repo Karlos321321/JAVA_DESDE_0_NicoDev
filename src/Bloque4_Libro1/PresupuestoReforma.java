@@ -1,11 +1,20 @@
 package Bloque4_Libro1;
+import java.security.PublicKey;
 import java.util.Scanner;
 
 public class PresupuestoReforma {
 	
+	//COLOR TEXTO
 	public static final String RESET = "\u001B[0m";
 	public static final String AZUL_NEGRITA = "\u001B[1;34m";
 	public static final String ROJO = "\u001B[1;31m";
+	
+	//COLOR FONDO TEXTO
+	public static final String TEXTO_SUBRAYADO = "\u001B[4m";
+	public static final String FONDO_AMARILLO = "\u001B[43m";
+	public static final String FONDO_BLANCO = "\u001B[47m";
+	
+	public static final int IVA = 21;
 	
 	public static void main(String[] args) {
 		
@@ -27,11 +36,11 @@ public class PresupuestoReforma {
 		double baseSinDescuento = subtotalMateriales+pvpGestionDesplazamiento;
 		double descuentoTotal = (baseSinDescuento*descuentoAplicable)/100;
 		double baseImponible = baseSinDescuento-descuentoTotal;
-		double ivaBaseImponible = (baseImponible*21)/100;
+		double ivaBaseImponible = (baseImponible*IVA)/100;
 		
 		double total = baseImponible+ivaBaseImponible;
 		
-		System.out.printf("\n" + AZUL_NEGRITA + "%s%n" + RESET , "===PRESUPUESTO DE REFORMA===");
+		System.out.printf("\n" + FONDO_BLANCO + AZUL_NEGRITA + "%s%n" + RESET , "===PRESUPUESTO DE REFORMA===");
 		System.out.printf("Metros cuadrados: %.2f%n" , salaReformar);
 		System.out.printf("Precio por m2: %.2f%n" , pvpM2);
 		System.out.printf("Coste de Gestion: %.2f%n" , pvpGestionDesplazamiento);
@@ -51,7 +60,7 @@ public class PresupuestoReforma {
 		System.out.printf("Base imponible: %.2f%n" , baseImponible);
 		System.out.printf("IVA%s %.2f%n" , "(21%):" , ivaBaseImponible);
 		System.out.println("----------------------------");
-		System.out.printf(ROJO + "TOTAL: %.2f%n" + RESET , total);
+		System.out.printf(FONDO_AMARILLO + ROJO + "TOTAL: %.2f%n" + RESET , total);
 		
 		
 	}
