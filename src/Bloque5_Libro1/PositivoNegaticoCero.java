@@ -14,6 +14,8 @@ public class PositivoNegaticoCero {
 		if (numero<0) System.out.println(numero + " es numero negativo !!!");
 		else if (numero==0) System.out.println(numero + " es el numero CERO !!!");
 		else System.out.println(numero + " es un numero Positivo !!!");
+		
+		sc.close();
 
 	}
 }
